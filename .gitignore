@@ -24,3 +24,6 @@ Desktop.ini
 
 # Editor settings
 .vscode/
+# Intermediate multiclass model checkpoints
+weights/multiclass/generator_epoch_*.pth
+weights/multiclass/generator_multiclass_final.pth
