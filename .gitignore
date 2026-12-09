@@ -27,3 +27,11 @@ Desktop.ini
 # Intermediate multiclass model checkpoints
 weights/multiclass/generator_epoch_*.pth
 weights/multiclass/generator_multiclass_final.pth
+# GAN intermediate checkpoints
+weights/gan/**/discriminator_*.pth
+weights/gan/**/training_state_*.pth
+weights/gan/full/generator_epoch_*.pth
+
+# Temporary report archives
+report_results.zip
+gan_report_results.zip
